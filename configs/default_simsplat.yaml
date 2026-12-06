@@ -1,0 +1,57 @@
+# Default Verified Hyperparameters for SimSplat Real2Sim Pipeline
+
+stage_a1_depth_alignment:
+  mode: scale
+  anchor_median: true
+  lap_thresh: 0.04            # 2nd-order disparity Laplacian edge cutoff
+  cliff_thresh: 0.18          # 4-neighbor relative depth jump guard
+  max_neighbors: 14           # visibility-verified covisibility neighbors
+  irls_iters: 6
+  tukey_c_init: 0.06
+  tukey_c_final: 0.04
+  confirm_abs: 0.03
+  confirm_rel: 0.025
+  free_abs: 0.06
+  free_rel: 0.04
+
+stage_a2_volumetric_sdf:
+  voxel_size_m: 0.020         # 2 cm GPU VoxelBlockGrid TSDF
+  trunc_mul: 4.0
+  weight_threshold: 0.0       # keep valid observed floor facets; speck filter removes isolated fragments
+  depth_max_da3_m: 5.5
+  depth_max_pda_lidar_m: 5.0
+  free_space_carve: true
+  min_free_views: 3
+  free_ratio: 1.5             # free/(occ+0.5) inverse-variance 1/z^2 carving threshold
+  carve_bias_m: 0.04
+  vertex_weld_m: 0.002        # 2 mm boundary vertex weld across TSDF chunk boundaries
+  min_cluster_area_m2: 0.005  # topological connected-component speck removal
+
+stage_a3_mesh_anchored_3dgs:
+  steps: 18000
+  n_init: 350000
+  max_splats: 1100000
+  refine_stop_iter: 11500
+  absgrad: true
+  grow_grad2d: 0.0008
+  prune_opa: 0.01
+  lambda_depth: 0.15          # annealed to 0.09 after refine_stop_iter
+  lambda_normal: 0.03
+  lambda_flat: 0.05
+  lambda_sh: 0.01
+  lambda_scale_max: 0.05      # hinge above 0.08 m max scale
+  lambda_anchor: 2.0          # 3D surface anchor hinge weight (clamped > 0.12 m)
+  anchor_deadzone_m: 0.015
+  anchor_prune_max_dist_m: 0.06
+  anchor_prune_min_opa: 0.55
+
+stage_b_isaac_lab_rl:
+  width: 224
+  height: 224
+  horizontal_fov_degrees: 90.0
+  camera_link: torso_link
+  camera_translation_m: [0.12, 0.0, 0.22]
+  encoder_model: facebook/dinov3-vits16-pretrain-lvd1689m
+  encoder_revision: 114c1379950215c8b35dfcd4e90a5c251dde0d32
+  locomotion_backend: unitree_velocity
+  collision_clearance_m: 0.27

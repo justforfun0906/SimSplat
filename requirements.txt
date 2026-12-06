@@ -1,0 +1,10 @@
+numpy>=1.24
+scipy>=1.10
+opencv-python>=4.8
+trimesh>=4.0
+open3d>=0.18
+plyfile>=1.0
+torch>=2.2
+torchmetrics>=1.2
+pyyaml>=6.0
+pillow>=10.0

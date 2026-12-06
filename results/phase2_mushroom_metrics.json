@@ -1,0 +1,300 @@
+{
+  "mushroom_honka/simsplat_li": {
+    "visual": {
+      "scene": "mushroom_honka",
+      "variant": "simsplat_li",
+      "num_splats": 1110761,
+      "train_views": 301,
+      "test_views": 33,
+      "train_seconds": 307.8824088573456,
+      "a1_stats": {
+        "scene": "mushroom_honka",
+        "views": 301,
+        "test_views": 33,
+        "s_icp": 1.0035771804002198,
+        "edge_kept_pct": 98.22881250380902,
+        "scale_std_pct": 0.480075366795063,
+        "pixels_before_mv_filter": 211449327,
+        "pixels_removed_mv_filter": 5583058,
+        "mv_removed_pct": 2.6403763394337973,
+        "seconds": 25.78071427345276
+      },
+      "ply_reload_max_psnr_diff_db": 0.0,
+      "usd_path": "<workspace>/unified_real2sim/outputs/mushroom_honka/simsplat_li/splats.usdc",
+      "psnr": 21.927600802797258,
+      "psnr_exp": 24.00891754843972,
+      "ssim": 0.8050801465005586,
+      "ssim_exp": 0.8106428574432026,
+      "lpips": 0.28339057731809036,
+      "lpips_exp": 0.26980394463647495,
+      "fps_224_b1": 513.4824488473616,
+      "fps_224_b16": 1460.9007013249227,
+      "fps_960_b1": 559.9784098843078,
+      "test_gmae": {
+        "gmae_median_cm": 1.1509180068969727,
+        "gmae_mae_cm": 4.442395642399788,
+        "gmae_over5cm_pct": 11.065627909385812,
+        "alpha_coverage_pct": 99.96552363099744
+      },
+      "robot_gmae": {
+        "gmae_median_cm": 1.9997835159301758,
+        "gmae_mae_cm": 4.381042718887329,
+        "gmae_over5cm_pct": 18.934993110318388,
+        "alpha_coverage_pct": 99.88064019577256
+      },
+      "splat_mesh_dist": {
+        "all_p50_cm": 1.9076752824628147,
+        "all_p90_cm": 3.2880796060265034,
+        "all_over5cm_pct": 1.659582934582687,
+        "opa03_p50_cm": 2.0320142615929173,
+        "opa03_over5cm_pct": 3.1378548280761054
+      }
+    },
+    "nav": {
+      "gt_metrics": {
+        "gt_free_area_m2": 7.075000000000001,
+        "rec_free_area_m2": 7.682500000000002,
+        "observed_area_m2": 26.410000000000004,
+        "false_free_ratio": 0.0,
+        "false_occupied_ratio": 0.000353356890459364,
+        "traversable_iou": 0.8118477593615715,
+        "obstacle_recall_thin": 0.9453125,
+        "obstacle_cells_thin": 384,
+        "obstacle_recall_general": 0.9763157894736842,
+        "obstacle_cells_general": 3040,
+        "floor_height_cells": 6931,
+        "floor_height_err_p50_cm": 0.5087635368262733,
+        "floor_height_err_p95_cm": 1.6119562923537987,
+        "floor_height_over3cm_pct": 1.0532390708411485,
+        "floor_height_window_err_p95_cm": 1.613303418563631,
+        "fall_risk_precision": 0.5932203389830508,
+        "fall_risk_recall": 0.29411764705882354,
+        "fall_risk_gt_cells": 119,
+        "floor_hole_area_m2": 0.05750000000000001,
+        "floor_hole_share_of_gt_floor": 0.003208705357142857,
+        "geodesic_pairs": 900,
+        "geodesic_disconnected_rate": 0.024444444444444446,
+        "geodesic_shortcut_rate": 0.0,
+        "geodesic_rel_err_median": 0.0004390180303648235,
+        "geodesic_rel_err_p90": 0.013306543052843098
+      },
+      "qual_metrics": {
+        "accuracy_m": 0.19624176520975614,
+        "completeness_m": 0.020540247270337503,
+        "chamfer_l1_m": 0.10839100624004683,
+        "precision_5cm": 0.702641,
+        "recall_5cm": 0.937446,
+        "fscore_5cm": 0.8032354318837964,
+        "normal_consistency": 0.7962696256918632,
+        "gt_samples_in_view_share": 1.0,
+        "floor_area_m2": 26.59798450623841,
+        "floor_roughness_rms_cm": 2.0152892304986727,
+        "floor_boundary_m_per_m2": 1.2987769942282767,
+        "small_components_per_100m2": 793.2931908826066,
+        "components": 260
+      },
+      "p2_run": {
+        "success": 40,
+        "fall": 0,
+        "timeout": 0,
+        "invalid": 0
+      },
+      "p2_plan": {
+        "success": 27,
+        "fall": 0,
+        "timeout": 13,
+        "invalid": 0
+      },
+      "p3_res": {
+        "p3": [
+          27,
+          2,
+          7,
+          4
+        ],
+        "p3_success": 27,
+        "p3_fall": 2,
+        "p3_timeout": 7,
+        "p3_invalid": 4
+      },
+      "usd_verify": {
+        "has_ParticleField3DGaussianSplat": true,
+        "num_splats_usd": 1110761,
+        "splats_bounds_min": [
+          -4.331882476806641,
+          -4.104313850402832,
+          -0.4806898832321167
+        ],
+        "splats_bounds_max": [
+          2.2877347469329834,
+          4.8478803634643555,
+          2.686521291732788
+        ],
+        "collision_bounds_min": [
+          -4.139999866485596,
+          -3.967264413833618,
+          -0.37390759587287903
+        ],
+        "collision_bounds_max": [
+          2.700000047683716,
+          4.836629867553711,
+          2.0131523609161377
+        ],
+        "floor_z_p05_diff_cm": 35.58547720313072,
+        "xy_min_diff_cm": [
+          19.188261032104492,
+          13.704943656921387
+        ]
+      }
+    }
+  },
+  "mushroom_classroom/simsplat_li": {
+    "visual": {
+      "scene": "mushroom_classroom",
+      "variant": "simsplat_li",
+      "num_splats": 1131081,
+      "train_views": 320,
+      "test_views": 79,
+      "train_seconds": 301.5683925151825,
+      "a1_stats": {
+        "scene": "mushroom_classroom",
+        "views": 320,
+        "test_views": 79,
+        "s_icp": 0.9989832258087499,
+        "edge_kept_pct": 96.87611548633834,
+        "scale_std_pct": 0.7793680764734745,
+        "pixels_before_mv_filter": 203011901,
+        "pixels_removed_mv_filter": 9086659,
+        "mv_removed_pct": 4.475924295689444,
+        "seconds": 24.736923694610596
+      },
+      "ply_reload_max_psnr_diff_db": 1.9073486328125e-06,
+      "usd_path": "<workspace>/unified_real2sim/outputs/mushroom_classroom/simsplat_li/splats.usdc",
+      "psnr": 20.960087727896774,
+      "psnr_exp": 21.69305243673204,
+      "ssim": 0.7393167120746419,
+      "ssim_exp": 0.743068446841421,
+      "lpips": 0.4027273092843309,
+      "lpips_exp": 0.3975825043795984,
+      "fps_224_b1": 601.2411009900006,
+      "fps_224_b16": 1560.4322919385486,
+      "fps_960_b1": 616.2973128807814,
+      "test_gmae": {
+        "gmae_median_cm": 1.7737984657287598,
+        "gmae_mae_cm": 6.256260722875595,
+        "gmae_over5cm_pct": 20.279216457276018,
+        "alpha_coverage_pct": 99.85906990657118
+      },
+      "robot_gmae": {
+        "gmae_median_cm": 2.3336410522460938,
+        "gmae_mae_cm": 5.6990355253219604,
+        "gmae_over5cm_pct": 25.830214782115423,
+        "alpha_coverage_pct": 99.94804969912117
+      },
+      "splat_mesh_dist": {
+        "all_p50_cm": 2.531650422844705,
+        "all_p90_cm": 4.296452518432742,
+        "all_over5cm_pct": 4.524698054339168,
+        "opa03_p50_cm": 2.66487071547412,
+        "opa03_over5cm_pct": 6.483043582258895
+      }
+    },
+    "nav": {
+      "gt_metrics": {
+        "gt_free_area_m2": 9.002500000000001,
+        "rec_free_area_m2": 9.437500000000002,
+        "observed_area_m2": 64.54250000000002,
+        "false_free_ratio": 0.018883643432379898,
+        "false_occupied_ratio": 0.003054707025826159,
+        "traversable_iou": 0.7173457508731083,
+        "obstacle_recall_thin": 0.9620563035495716,
+        "obstacle_cells_thin": 817,
+        "obstacle_recall_general": 0.9795081967213115,
+        "obstacle_cells_general": 8052,
+        "floor_height_cells": 15354,
+        "floor_height_err_p50_cm": 1.169821812743059,
+        "floor_height_err_p95_cm": 2.928100353576813,
+        "floor_height_over3cm_pct": 4.480917024879511,
+        "floor_height_window_err_p95_cm": 2.90229745302193,
+        "fall_risk_precision": 0.005847953216374269,
+        "fall_risk_recall": 0.07407407407407407,
+        "fall_risk_gt_cells": 27,
+        "floor_hole_area_m2": 0.7300000000000001,
+        "floor_hole_share_of_gt_floor": 0.01726278451078924,
+        "geodesic_pairs": 900,
+        "geodesic_disconnected_rate": 0.09888888888888889,
+        "geodesic_shortcut_rate": 0.0,
+        "geodesic_rel_err_median": 0.0017088318989663088,
+        "geodesic_rel_err_p90": 0.04600633907702123
+      },
+      "qual_metrics": {
+        "accuracy_m": 0.0757261393109211,
+        "completeness_m": 0.03783191382176922,
+        "chamfer_l1_m": 0.05677902656634516,
+        "precision_5cm": 0.680656,
+        "recall_5cm": 0.781714,
+        "fscore_5cm": 0.7276931616266746,
+        "normal_consistency": 0.7642161624046033,
+        "gt_samples_in_view_share": 1.0,
+        "floor_area_m2": 51.666135154493155,
+        "floor_roughness_rms_cm": 1.6051034919318168,
+        "floor_boundary_m_per_m2": 0.7100343728404306,
+        "small_components_per_100m2": 780.0080242018122,
+        "components": 450
+      },
+      "p2_run": {
+        "success": 36,
+        "fall": 1,
+        "timeout": 0,
+        "invalid": 3
+      },
+      "p2_plan": {
+        "success": 38,
+        "fall": 2,
+        "timeout": 0,
+        "invalid": 0
+      },
+      "p3_res": {
+        "p3": [
+          31,
+          1,
+          0,
+          8
+        ],
+        "p3_success": 31,
+        "p3_fall": 1,
+        "p3_timeout": 0,
+        "p3_invalid": 8
+      },
+      "usd_verify": {
+        "has_ParticleField3DGaussianSplat": true,
+        "num_splats_usd": 1131081,
+        "splats_bounds_min": [
+          -5.218716621398926,
+          -5.307041645050049,
+          -1.2451682090759277
+        ],
+        "splats_bounds_max": [
+          5.588903903961182,
+          4.4574737548828125,
+          3.556511163711548
+        ],
+        "collision_bounds_min": [
+          -4.947371482849121,
+          -5.108202934265137,
+          -0.12677690386772156
+        ],
+        "collision_bounds_max": [
+          5.410574436187744,
+          4.464182376861572,
+          2.00886869430542
+        ],
+        "floor_z_p05_diff_cm": 10.248026996850967,
+        "xy_min_diff_cm": [
+          27.13451385498047,
+          19.88387107849121
+        ]
+      }
+    }
+  }
+}

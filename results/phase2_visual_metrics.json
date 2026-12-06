@@ -1,0 +1,527 @@
+{
+  "5f99900f09/simsplat_da3": {
+    "scene": "5f99900f09",
+    "label": "simsplat_da3",
+    "model_type": "ply",
+    "num_splats": 1098532,
+    "test_views": 24,
+    "psnr": 23.633970022201538,
+    "psnr_exp": 25.355680227279663,
+    "ssim": 0.856878307958444,
+    "ssim_exp": 0.8591461976369222,
+    "lpips": 0.22459015684823194,
+    "lpips_exp": 0.21780009878178438,
+    "fps_224_b1": 411.9634245363163,
+    "fps_224_b16": 1258.7386514742934,
+    "fps_960_b1": 537.2615064878318,
+    "test_gmae": {
+      "gmae_median_cm": 1.0807514190673828,
+      "gmae_mae_cm": 3.38507778942585,
+      "gmae_over5cm_pct": 8.948158901041953,
+      "alpha_coverage_pct": 99.93527585734459
+    },
+    "robot_gmae": {
+      "gmae_median_cm": 2.6917994022369385,
+      "gmae_mae_cm": 6.1254192143678665,
+      "gmae_over5cm_pct": 27.51908926498115,
+      "alpha_coverage_pct": 99.97925378101363
+    },
+    "splat_mesh_dist": {
+      "all_p50_cm": 2.254592432482945,
+      "all_p90_cm": 3.7584484107127127,
+      "all_over5cm_pct": 2.6142160628912037,
+      "opa03_p50_cm": 2.4058016426778726,
+      "opa03_over5cm_pct": 4.277759362224209
+    }
+  },
+  "09c1414f1b/simsplat_da3": {
+    "scene": "09c1414f1b",
+    "label": "simsplat_da3",
+    "model_type": "ply",
+    "num_splats": 1020198,
+    "test_views": 34,
+    "psnr": 22.99749486586627,
+    "psnr_exp": 24.284207400153665,
+    "ssim": 0.8534011490204755,
+    "ssim_exp": 0.8546448700568255,
+    "lpips": 0.22446781133904176,
+    "lpips_exp": 0.2186153539839913,
+    "fps_224_b1": 275.17634356965175,
+    "fps_224_b16": 1220.1397643953537,
+    "fps_960_b1": 506.6946847169479,
+    "test_gmae": {
+      "gmae_median_cm": 1.1647462844848633,
+      "gmae_mae_cm": 3.8152385503053665,
+      "gmae_over5cm_pct": 10.77941659961548,
+      "alpha_coverage_pct": 99.8775091878084
+    },
+    "robot_gmae": {
+      "gmae_median_cm": 3.1603842973709106,
+      "gmae_mae_cm": 6.561800837516785,
+      "gmae_over5cm_pct": 35.72245218700195,
+      "alpha_coverage_pct": 99.36112267335437
+    },
+    "splat_mesh_dist": {
+      "all_p50_cm": 2.169086741924886,
+      "all_p90_cm": 3.802929704444686,
+      "all_over5cm_pct": 3.1453698203682032,
+      "opa03_p50_cm": 2.3057041607616076,
+      "opa03_over5cm_pct": 4.997655402831101
+    }
+  },
+  "3db0a1c8f3/simsplat_da3": {
+    "scene": "3db0a1c8f3",
+    "label": "simsplat_da3",
+    "model_type": "ply",
+    "num_splats": 812288,
+    "test_views": 41,
+    "psnr": 23.296718225246522,
+    "psnr_exp": 25.303392363757624,
+    "ssim": 0.8605827049511235,
+    "ssim_exp": 0.8634552563109049,
+    "lpips": 0.28408478382157115,
+    "lpips_exp": 0.2714125379556563,
+    "fps_224_b1": 716.3902872496396,
+    "fps_224_b16": 1980.4524196556497,
+    "fps_960_b1": 739.3474823014186,
+    "test_gmae": {
+      "gmae_median_cm": 1.2527227401733398,
+      "gmae_mae_cm": 3.077925927937031,
+      "gmae_over5cm_pct": 9.584703849853991,
+      "alpha_coverage_pct": 99.80932475115904
+    },
+    "robot_gmae": {
+      "gmae_median_cm": 2.725692093372345,
+      "gmae_mae_cm": 5.3168341517448425,
+      "gmae_over5cm_pct": 26.8749929025933,
+      "alpha_coverage_pct": 99.67806047708928
+    },
+    "splat_mesh_dist": {
+      "all_p50_cm": 2.204408640251006,
+      "all_p90_cm": 3.7920203835963875,
+      "all_over5cm_pct": 2.347812598487236,
+      "opa03_p50_cm": 2.3400399599727737,
+      "opa03_over5cm_pct": 3.9230715839854184
+    }
+  },
+  "578511c8a9/simsplat_da3": {
+    "scene": "578511c8a9",
+    "label": "simsplat_da3",
+    "model_type": "ply",
+    "num_splats": 1099979,
+    "test_views": 28,
+    "psnr": 23.586766958236694,
+    "psnr_exp": 24.415776252746582,
+    "ssim": 0.853860786982945,
+    "ssim_exp": 0.8560770920344761,
+    "lpips": 0.2487597053072282,
+    "lpips_exp": 0.24564512552959578,
+    "fps_224_b1": 428.26783389442465,
+    "fps_224_b16": 1388.0346594085636,
+    "fps_960_b1": 597.8118721848831,
+    "test_gmae": {
+      "gmae_median_cm": 1.3221502304077148,
+      "gmae_mae_cm": 4.028445482254028,
+      "gmae_over5cm_pct": 12.768385121974072,
+      "alpha_coverage_pct": 99.88038153135635
+    },
+    "robot_gmae": {
+      "gmae_median_cm": 3.628230094909668,
+      "gmae_mae_cm": 9.979631751775742,
+      "gmae_over5cm_pct": 38.33989771756324,
+      "alpha_coverage_pct": 99.80363848069858
+    },
+    "splat_mesh_dist": {
+      "all_p50_cm": 2.594689083930698,
+      "all_p90_cm": 4.436628232833044,
+      "all_over5cm_pct": 5.578924688562236,
+      "opa03_p50_cm": 2.740220052488354,
+      "opa03_over5cm_pct": 8.276998635743519
+    }
+  },
+  "1ada7a0617/simsplat_da3": {
+    "scene": "1ada7a0617",
+    "label": "simsplat_da3",
+    "model_type": "ply",
+    "num_splats": 670989,
+    "test_views": 14,
+    "psnr": 20.94262981414795,
+    "psnr_exp": 22.81830338069371,
+    "ssim": 0.8684227594307491,
+    "ssim_exp": 0.8751592040061951,
+    "lpips": 0.2913040284599577,
+    "lpips_exp": 0.2784969551222665,
+    "fps_224_b1": 503.9966234433368,
+    "fps_224_b16": 1662.0033847701563,
+    "fps_960_b1": 614.7476129662231,
+    "test_gmae": {
+      "gmae_median_cm": 1.6985535621643066,
+      "gmae_mae_cm": 6.099839508533478,
+      "gmae_over5cm_pct": 19.368687216867894,
+      "alpha_coverage_pct": 99.9661033042642
+    },
+    "robot_gmae": {
+      "gmae_median_cm": 2.419459819793701,
+      "gmae_mae_cm": 5.971944704651833,
+      "gmae_over5cm_pct": 28.826045800084305,
+      "alpha_coverage_pct": 99.95405388226534
+    },
+    "splat_mesh_dist": {
+      "all_p50_cm": 1.7358671523548954,
+      "all_p90_cm": 2.978252900454148,
+      "all_over5cm_pct": 1.4514395914090992,
+      "opa03_p50_cm": 1.8476187355108913,
+      "opa03_over5cm_pct": 2.3119904308451975
+    }
+  },
+  "21d970d8de/simsplat_da3": {
+    "scene": "21d970d8de",
+    "label": "simsplat_da3",
+    "model_type": "ply",
+    "num_splats": 1048874,
+    "test_views": 19,
+    "psnr": 23.180295442280016,
+    "psnr_exp": 24.22880654585989,
+    "ssim": 0.847912703689776,
+    "ssim_exp": 0.8515368103981018,
+    "lpips": 0.24422950611302727,
+    "lpips_exp": 0.23836611603435717,
+    "fps_224_b1": 232.54775105282937,
+    "fps_224_b16": 1008.7794535309664,
+    "fps_960_b1": 518.9589152987353,
+    "test_gmae": {
+      "gmae_median_cm": 1.7518877983093262,
+      "gmae_mae_cm": 5.252298340201378,
+      "gmae_over5cm_pct": 17.709156609141967,
+      "alpha_coverage_pct": 99.95618703156465
+    },
+    "robot_gmae": {
+      "gmae_median_cm": 2.0365357398986816,
+      "gmae_mae_cm": 4.956677928566933,
+      "gmae_over5cm_pct": 21.59129979743757,
+      "alpha_coverage_pct": 99.95006492567434
+    },
+    "splat_mesh_dist": {
+      "all_p50_cm": 2.2765814523064214,
+      "all_p90_cm": 4.011774054190807,
+      "all_over5cm_pct": 3.8753939939401683,
+      "opa03_p50_cm": 2.4457804502914913,
+      "opa03_over5cm_pct": 6.168918797344225
+    }
+  },
+  "27dd4da69e/simsplat_da3": {
+    "scene": "27dd4da69e",
+    "label": "simsplat_da3",
+    "model_type": "ply",
+    "num_splats": 906214,
+    "test_views": 43,
+    "psnr": 21.577306836150413,
+    "psnr_exp": 23.612084144769714,
+    "ssim": 0.8676782693973807,
+    "ssim_exp": 0.8748345610707305,
+    "lpips": 0.2914807650932046,
+    "lpips_exp": 0.2756906938414241,
+    "fps_224_b1": 294.70462949737305,
+    "fps_224_b16": 981.8299117875799,
+    "fps_960_b1": 404.6201792506479,
+    "test_gmae": {
+      "gmae_median_cm": 1.4023661613464355,
+      "gmae_mae_cm": 2.7708861976861954,
+      "gmae_over5cm_pct": 9.992760097143037,
+      "alpha_coverage_pct": 99.97147009077358
+    },
+    "robot_gmae": {
+      "gmae_median_cm": 2.2074878215789795,
+      "gmae_mae_cm": 4.517943039536476,
+      "gmae_over5cm_pct": 22.479057584827487,
+      "alpha_coverage_pct": 99.81829335679217
+    },
+    "splat_mesh_dist": {
+      "all_p50_cm": 1.8087756248170557,
+      "all_p90_cm": 3.179730632123782,
+      "all_over5cm_pct": 1.1587770659027559,
+      "opa03_p50_cm": 1.8809735828243395,
+      "opa03_over5cm_pct": 2.242352157024983
+    }
+  },
+  "5942004064/simsplat_da3": {
+    "scene": "5942004064",
+    "label": "simsplat_da3",
+    "model_type": "ply",
+    "num_splats": 1009505,
+    "test_views": 31,
+    "psnr": 22.004853863869943,
+    "psnr_exp": 23.90205943199896,
+    "ssim": 0.8598819701902328,
+    "ssim_exp": 0.8684158440559141,
+    "lpips": 0.2963138881229585,
+    "lpips_exp": 0.2740977473797337,
+    "fps_224_b1": 656.466264255132,
+    "fps_224_b16": 1579.142721193207,
+    "fps_960_b1": 563.1514441279759,
+    "test_gmae": {
+      "gmae_median_cm": 1.4671802520751953,
+      "gmae_mae_cm": 3.773721680045128,
+      "gmae_over5cm_pct": 14.340745327787833,
+      "alpha_coverage_pct": 99.96620062636937
+    },
+    "robot_gmae": {
+      "gmae_median_cm": 2.30712890625,
+      "gmae_mae_cm": 4.6098314225673676,
+      "gmae_over5cm_pct": 21.189169371056852,
+      "alpha_coverage_pct": 99.97813370738908
+    },
+    "splat_mesh_dist": {
+      "all_p50_cm": 1.924082160212009,
+      "all_p90_cm": 3.420456990343713,
+      "all_over5cm_pct": 1.9307482379978307,
+      "opa03_p50_cm": 1.9906452588620869,
+      "opa03_over5cm_pct": 2.722763619064942
+    }
+  },
+  "7831862f02/simsplat_da3": {
+    "scene": "7831862f02",
+    "label": "simsplat_da3",
+    "model_type": "ply",
+    "num_splats": 792300,
+    "test_views": 22,
+    "psnr": 22.953786676580254,
+    "psnr_exp": 24.663135701959785,
+    "ssim": 0.7942996052178469,
+    "ssim_exp": 0.7984182103113695,
+    "lpips": 0.29582416875795886,
+    "lpips_exp": 0.28779168156060303,
+    "fps_224_b1": 295.6574668101143,
+    "fps_224_b16": 1218.701068008088,
+    "fps_960_b1": 593.1307582801546,
+    "test_gmae": {
+      "gmae_median_cm": 1.1194467544555664,
+      "gmae_mae_cm": 2.7439966797828674,
+      "gmae_over5cm_pct": 7.7231500321265205,
+      "alpha_coverage_pct": 99.98600058184442
+    },
+    "robot_gmae": {
+      "gmae_median_cm": 3.837728500366211,
+      "gmae_mae_cm": 8.000507205724716,
+      "gmae_over5cm_pct": 39.179753610230634,
+      "alpha_coverage_pct": 99.97805680242233
+    },
+    "splat_mesh_dist": {
+      "all_p50_cm": 2.2839847517376466,
+      "all_p90_cm": 4.053630729596806,
+      "all_over5cm_pct": 4.663132651773318,
+      "opa03_p50_cm": 2.530027675103595,
+      "opa03_over5cm_pct": 8.283762554498438
+    }
+  },
+  "9071e139d9/simsplat_da3": {
+    "scene": "9071e139d9",
+    "label": "simsplat_da3",
+    "model_type": "ply",
+    "num_splats": 1027315,
+    "test_views": 17,
+    "psnr": 24.392307618085077,
+    "psnr_exp": 26.188337887034695,
+    "ssim": 0.8972168073934668,
+    "ssim_exp": 0.900521762230817,
+    "lpips": 0.1438500644529567,
+    "lpips_exp": 0.13735893127672813,
+    "fps_224_b1": 264.3049055437844,
+    "fps_224_b16": 907.8522142608543,
+    "fps_960_b1": 390.00289034750335,
+    "test_gmae": {
+      "gmae_median_cm": 1.181793212890625,
+      "gmae_mae_cm": 3.1014371663331985,
+      "gmae_over5cm_pct": 8.872758139634989,
+      "alpha_coverage_pct": 99.97571140321907
+    },
+    "robot_gmae": {
+      "gmae_median_cm": 3.6606669425964355,
+      "gmae_mae_cm": 6.264794617891312,
+      "gmae_over5cm_pct": 36.57834084504236,
+      "alpha_coverage_pct": 99.97428064908846
+    },
+    "splat_mesh_dist": {
+      "all_p50_cm": 2.0291790660474276,
+      "all_p90_cm": 3.6627783870560973,
+      "all_over5cm_pct": 3.0922355849958385,
+      "opa03_p50_cm": 2.188285097927245,
+      "opa03_over5cm_pct": 5.399435334045261
+    }
+  },
+  "99fa5c25e1/simsplat_da3": {
+    "scene": "99fa5c25e1",
+    "label": "simsplat_da3",
+    "model_type": "ply",
+    "num_splats": 1123359,
+    "test_views": 22,
+    "psnr": 22.857144182378594,
+    "psnr_exp": 23.999869259920988,
+    "ssim": 0.8304082317785784,
+    "ssim_exp": 0.8332464369860563,
+    "lpips": 0.2450173029845411,
+    "lpips_exp": 0.24119120768525384,
+    "fps_224_b1": 99.53121557485665,
+    "fps_224_b16": 621.7071330959564,
+    "fps_960_b1": 428.23833241770393,
+    "test_gmae": {
+      "gmae_median_cm": 1.008749008178711,
+      "gmae_mae_cm": 4.162284731864929,
+      "gmae_over5cm_pct": 12.015182572678903,
+      "alpha_coverage_pct": 99.82964329338864
+    },
+    "robot_gmae": {
+      "gmae_median_cm": 3.2732129096984863,
+      "gmae_mae_cm": 10.500966012477875,
+      "gmae_over5cm_pct": 36.195598262157986,
+      "alpha_coverage_pct": 99.83374414147887
+    },
+    "splat_mesh_dist": {
+      "all_p50_cm": 2.1337193956694804,
+      "all_p90_cm": 3.8897704732000236,
+      "all_over5cm_pct": 3.7565907247816597,
+      "opa03_p50_cm": 2.285625234922579,
+      "opa03_over5cm_pct": 5.992114291566388
+    }
+  },
+  "a8bf42d646/simsplat_da3": {
+    "scene": "a8bf42d646",
+    "label": "simsplat_da3",
+    "model_type": "ply",
+    "num_splats": 1104717,
+    "test_views": 37,
+    "psnr": 22.07153183705098,
+    "psnr_exp": 23.52019737862252,
+    "ssim": 0.8071590009573344,
+    "ssim_exp": 0.8136292639616374,
+    "lpips": 0.25324393808841705,
+    "lpips_exp": 0.24627480414268133,
+    "fps_224_b1": 241.241139631327,
+    "fps_224_b16": 931.9583983101702,
+    "fps_960_b1": 448.9243398249214,
+    "test_gmae": {
+      "gmae_median_cm": 1.3226985931396484,
+      "gmae_mae_cm": 3.1904570758342743,
+      "gmae_over5cm_pct": 9.518575272602266,
+      "alpha_coverage_pct": 99.668450350329
+    },
+    "robot_gmae": {
+      "gmae_median_cm": 2.306079864501953,
+      "gmae_mae_cm": 5.569245293736458,
+      "gmae_over5cm_pct": 24.664942138353073,
+      "alpha_coverage_pct": 99.98346049798373
+    },
+    "splat_mesh_dist": {
+      "all_p50_cm": 2.0259449686767144,
+      "all_p90_cm": 3.4774677429286283,
+      "all_over5cm_pct": 1.7288590652628684,
+      "opa03_p50_cm": 2.0817564658588434,
+      "opa03_over5cm_pct": 2.8904597450898537
+    }
+  },
+  "ac48a9b736/simsplat_da3": {
+    "scene": "ac48a9b736",
+    "label": "simsplat_da3",
+    "model_type": "ply",
+    "num_splats": 1099525,
+    "test_views": 16,
+    "psnr": 20.78608751296997,
+    "psnr_exp": 22.059787452220917,
+    "ssim": 0.7997882328927517,
+    "ssim_exp": 0.8092427290976048,
+    "lpips": 0.2663666461594403,
+    "lpips_exp": 0.2558000423014164,
+    "fps_224_b1": 537.5290302929488,
+    "fps_224_b16": 1448.5900681190249,
+    "fps_960_b1": 588.9931091752117,
+    "test_gmae": {
+      "gmae_median_cm": 1.2325763702392578,
+      "gmae_mae_cm": 3.6396507173776627,
+      "gmae_over5cm_pct": 11.647397245416313,
+      "alpha_coverage_pct": 99.91912946374228
+    },
+    "robot_gmae": {
+      "gmae_median_cm": 2.4287164211273193,
+      "gmae_mae_cm": 5.895775556564331,
+      "gmae_over5cm_pct": 24.76655715536038,
+      "alpha_coverage_pct": 99.83101274754222
+    },
+    "splat_mesh_dist": {
+      "all_p50_cm": 2.1419453974072273,
+      "all_p90_cm": 3.751109582148894,
+      "all_over5cm_pct": 2.597576226097633,
+      "opa03_p50_cm": 2.255397824456468,
+      "opa03_over5cm_pct": 4.269618414682452
+    }
+  },
+  "bde1e479ad/simsplat_da3": {
+    "scene": "bde1e479ad",
+    "label": "simsplat_da3",
+    "model_type": "ply",
+    "num_splats": 1098555,
+    "test_views": 29,
+    "psnr": 22.529422496927197,
+    "psnr_exp": 23.294120985886146,
+    "ssim": 0.8549898410665577,
+    "ssim_exp": 0.8569404153988279,
+    "lpips": 0.2558574250032162,
+    "lpips_exp": 0.2524159499283495,
+    "fps_224_b1": 581.4541219375898,
+    "fps_224_b16": 1529.253972141039,
+    "fps_960_b1": 637.4436850206926,
+    "test_gmae": {
+      "gmae_median_cm": 1.5911340713500977,
+      "gmae_mae_cm": 6.55694305896759,
+      "gmae_over5cm_pct": 17.336165967902463,
+      "alpha_coverage_pct": 99.86612547290245
+    },
+    "robot_gmae": {
+      "gmae_median_cm": 3.1694889068603516,
+      "gmae_mae_cm": 8.460026234388351,
+      "gmae_over5cm_pct": 32.10142596507555,
+      "alpha_coverage_pct": 99.98854658542852
+    },
+    "splat_mesh_dist": {
+      "all_p50_cm": 2.3703271488827222,
+      "all_p90_cm": 4.138741572965396,
+      "all_over5cm_pct": 4.15199967229679,
+      "opa03_p50_cm": 2.4923295981189857,
+      "opa03_over5cm_pct": 6.169104582408626
+    }
+  },
+  "c5439f4607/simsplat_da3": {
+    "scene": "c5439f4607",
+    "label": "simsplat_da3",
+    "model_type": "ply",
+    "num_splats": 1099018,
+    "test_views": 28,
+    "psnr": 25.77322200366429,
+    "psnr_exp": 26.476896933146886,
+    "ssim": 0.8945575164897102,
+    "ssim_exp": 0.8953304205621991,
+    "lpips": 0.1651130904044424,
+    "lpips_exp": 0.1664458154035466,
+    "fps_224_b1": 562.0768433444549,
+    "fps_224_b16": 1523.7181236096098,
+    "fps_960_b1": 603.1910095064751,
+    "test_gmae": {
+      "gmae_median_cm": 1.5530943870544434,
+      "gmae_mae_cm": 4.682202264666557,
+      "gmae_over5cm_pct": 16.646735041713267,
+      "alpha_coverage_pct": 99.7645505394442
+    },
+    "robot_gmae": {
+      "gmae_median_cm": 2.8282105922698975,
+      "gmae_mae_cm": 6.690321862697601,
+      "gmae_over5cm_pct": 30.171470003553285,
+      "alpha_coverage_pct": 99.7950028224249
+    },
+    "splat_mesh_dist": {
+      "all_p50_cm": 1.837524008131338,
+      "all_p90_cm": 3.4062735688305303,
+      "all_over5cm_pct": 2.4753916678343755,
+      "opa03_p50_cm": 1.9275081093418598,
+      "opa03_over5cm_pct": 3.87911622865083
+    }
+  }
+}

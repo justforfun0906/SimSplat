@@ -1,0 +1,160 @@
+{
+  "test1_visual_3dgs_5f99900f09_train": {
+    "obs_mode": "visual_3dgs",
+    "eval_only": false,
+    "nav_directory": "<workspace>/isaaclab_rgb_nav/assets/gt/5f99900f09/navigation_simsplat_da3",
+    "splat_ply": "<workspace>/unified_real2sim/outputs/5f99900f09/simsplat_da3/splats.ply",
+    "floor_z": 0.177600543266838,
+    "num_envs": 16,
+    "iterations": 10,
+    "wall_seconds": 358.62669637519866,
+    "feature_dim": 384,
+    "render_calls": 1123,
+    "provider_metrics": {
+      "renderer/fps": 559.3128598416575,
+      "renderer/latency_ms": 28.60652981325984,
+      "renderer/batch_size": 16,
+      "system/gpu_memory": 1842675712.0,
+      "encoder/latency_ms": 6.807274185121059
+    },
+    "mean_ppo_fps": 50.38644575214828,
+    "last_losses": {
+      "value": 0.9017931438982487,
+      "surrogate": -0.03228624574840069,
+      "entropy": 2.18130224943161
+    },
+    "best_success": 0.0,
+    "best_spl": 0.0,
+    "last_eval_summary": {
+      "success": 0.0,
+      "spl": 0.0,
+      "fall": 0.0,
+      "timeout": 1.0,
+      "collisions": 0.0,
+      "path_length": 0.3280597933626268,
+      "torso_collisions": 0.0,
+      "head_collisions": 0.0,
+      "arm_collisions": 0.0,
+      "time_to_goal": 0.0,
+      "collision_rate": 0.0
+    },
+    "latest_checkpoint": "<workspace>/unified_real2sim/outputs/isaaclab_e2e_test/visual_3dgs_5f999/latest.pt",
+    "ego_rgb_grid": "<workspace>/unified_real2sim/outputs/isaaclab_e2e_test/visual_3dgs_5f999/ego_rgb_grid.png"
+  },
+  "test1_visual_3dgs_5f99900f09_resume_eval": {
+    "obs_mode": "visual_3dgs",
+    "eval_only": true,
+    "nav_directory": "<workspace>/isaaclab_rgb_nav/assets/gt/5f99900f09/navigation_simsplat_da3",
+    "splat_ply": "<workspace>/unified_real2sim/outputs/5f99900f09/simsplat_da3/splats.ply",
+    "floor_z": 0.177600543266838,
+    "num_envs": 16,
+    "iterations": 10,
+    "wall_seconds": 130.7065377640538,
+    "feature_dim": 384,
+    "render_calls": 403,
+    "provider_metrics": {
+      "renderer/fps": 557.2774997577301,
+      "renderer/latency_ms": 28.711010236293077,
+      "renderer/batch_size": 16,
+      "system/gpu_memory": 1828350464.0,
+      "encoder/latency_ms": 6.5009756945073605
+    },
+    "mean_ppo_fps": 0.0,
+    "last_losses": {},
+    "best_success": 0.0,
+    "best_spl": 0.0,
+    "last_eval_summary": {
+      "success": 0.0,
+      "spl": 0.0,
+      "fall": 0.0,
+      "timeout": 1.0,
+      "collisions": 0.015625,
+      "path_length": 0.42723926895996556,
+      "torso_collisions": 0.0,
+      "head_collisions": 0.0,
+      "arm_collisions": 0.015625,
+      "time_to_goal": 0.0,
+      "collision_rate": 0.015625
+    },
+    "latest_checkpoint": "<workspace>/unified_real2sim/outputs/isaaclab_e2e_test/visual_3dgs_5f999/latest.pt",
+    "ego_rgb_grid": null
+  },
+  "test2_height_scan_5f99900f09_train": {
+    "obs_mode": "height_scan",
+    "eval_only": false,
+    "nav_directory": "<workspace>/isaaclab_rgb_nav/assets/gt/5f99900f09/navigation_simsplat_da3",
+    "splat_ply": "<workspace>/unified_real2sim/outputs/5f99900f09/simsplat_da3/splats.ply",
+    "floor_z": 0.177600543266838,
+    "num_envs": 16,
+    "iterations": 5,
+    "wall_seconds": 161.31423913082108,
+    "feature_dim": 98,
+    "render_calls": 0,
+    "provider_metrics": {},
+    "mean_ppo_fps": 55.91251376219075,
+    "last_losses": {
+      "value": 0.0747315738350153,
+      "surrogate": -0.04103103880770505,
+      "entropy": 2.1796743750572203
+    },
+    "best_success": 0.0,
+    "best_spl": 0.0,
+    "last_eval_summary": {
+      "success": 0.0,
+      "spl": 0.0,
+      "fall": 0.0,
+      "timeout": 1.0,
+      "collisions": 0.0,
+      "path_length": 0.1769212102808524,
+      "torso_collisions": 0.0,
+      "head_collisions": 0.0,
+      "arm_collisions": 0.0,
+      "time_to_goal": 0.0,
+      "collision_rate": 0.0
+    },
+    "latest_checkpoint": "<workspace>/unified_real2sim/outputs/isaaclab_e2e_test/height_scan_5f999/latest.pt",
+    "ego_rgb_grid": null
+  },
+  "test3_visual_3dgs_mushroom_honka_train": {
+    "obs_mode": "visual_3dgs",
+    "eval_only": false,
+    "nav_directory": "<workspace>/isaaclab_rgb_nav/assets/gt/mushroom_honka/navigation_simsplat_li",
+    "splat_ply": "<workspace>/unified_real2sim/outputs/mushroom_honka/simsplat_li/splats.ply",
+    "floor_z": 0.02763194259745367,
+    "num_envs": 4,
+    "iterations": 3,
+    "wall_seconds": 528.5114710708149,
+    "feature_dim": 384,
+    "render_calls": 1698,
+    "provider_metrics": {
+      "renderer/fps": 579.0875137332088,
+      "renderer/latency_ms": 6.9074188359081745,
+      "renderer/batch_size": 4,
+      "system/gpu_memory": 928370688.0,
+      "encoder/latency_ms": 3.9992444217205048
+    },
+    "mean_ppo_fps": 13.71009232054012,
+    "last_losses": {
+      "value": 6.936387861706317,
+      "surrogate": 0.4451478097587824,
+      "entropy": 2.203764045238495
+    },
+    "best_success": 0.015625,
+    "best_spl": 0.015625,
+    "last_eval_summary": {
+      "success": 0.015625,
+      "spl": 0.015625,
+      "fall": 0.109375,
+      "timeout": 0.875,
+      "collisions": 1.265625,
+      "path_length": 1.1655456568987574,
+      "torso_collisions": 0.03125,
+      "head_collisions": 0.5,
+      "arm_collisions": 1.65625,
+      "time_to_goal": 12.0,
+      "collision_rate": 0.5
+    },
+    "latest_checkpoint": "<workspace>/unified_real2sim/outputs/isaaclab_e2e_test/visual_3dgs_honka/latest.pt",
+    "ego_rgb_grid": "<workspace>/unified_real2sim/outputs/isaaclab_e2e_test/visual_3dgs_honka/ego_rgb_grid.png"
+  }
+}

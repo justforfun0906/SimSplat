@@ -1,0 +1,47 @@
+{
+ "5f99900f09/fix_2dgs_da3": {
+  "accuracy_m": 0.02592493562458912,
+  "completeness_m": 0.0584537550189615,
+  "chamfer_l1_m": 0.04218934532177531,
+  "precision_5cm": 0.902273,
+  "recall_5cm": 0.836963,
+  "fscore_5cm": 0.8683917730532257,
+  "normal_consistency": 0.8122174414761872,
+  "gt_samples_in_view_share": 1.0,
+  "floor_area_m2": 37.011690231361015,
+  "floor_roughness_rms_cm": 1.1329658744887479,
+  "floor_boundary_m_per_m2": 0.4923473118682636,
+  "small_components_per_100m2": 399.87365903812616,
+  "components": 171
+ },
+ "3db0a1c8f3/fix_2dgs_da3": {
+  "accuracy_m": 0.030267660613814362,
+  "completeness_m": 0.08898968347526216,
+  "chamfer_l1_m": 0.05962867204453826,
+  "precision_5cm": 0.86077,
+  "recall_5cm": 0.821177,
+  "fscore_5cm": 0.8405074907711123,
+  "normal_consistency": 0.7924943140490543,
+  "gt_samples_in_view_share": 1.0,
+  "floor_area_m2": 27.96003145489872,
+  "floor_roughness_rms_cm": 1.5342119350543815,
+  "floor_boundary_m_per_m2": 0.8970864814780166,
+  "small_components_per_100m2": 532.9035492694145,
+  "components": 157
+ },
+ "3db0a1c8f3/omega_cleaninit": {
+  "accuracy_m": 0.02913567510713364,
+  "completeness_m": 0.0968194770946732,
+  "chamfer_l1_m": 0.06297757610090342,
+  "precision_5cm": 0.882021,
+  "recall_5cm": 0.802299,
+  "fscore_5cm": 0.8402733046915076,
+  "normal_consistency": 0.8493729981309939,
+  "gt_samples_in_view_share": 1.0,
+  "floor_area_m2": 71.21082589222728,
+  "floor_roughness_rms_cm": 1.716758021783896,
+  "floor_boundary_m_per_m2": 4.613171814558743,
+  "small_components_per_100m2": 1140.2760603126644,
+  "components": 895
+ }
+}

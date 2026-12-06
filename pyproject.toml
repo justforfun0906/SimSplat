@@ -1,0 +1,29 @@
+[build-system]
+requires = ["setuptools>=68.0"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "simsplat"
+version = "0.1.0"
+description = "Decoupled Volumetric Free-Space Carving SDF Collision + Mesh-Anchored 3DGS for Real2Sim Robotics RL"
+readme = "README.md"
+license = {text = "MIT"}
+requires-python = ">=3.10"
+dependencies = [
+    "numpy>=1.24",
+    "scipy>=1.10",
+    "opencv-python>=4.8",
+    "trimesh>=4.0",
+    "open3d>=0.18",
+    "plyfile>=1.0",
+    "torch>=2.2",
+    "torchmetrics>=1.2",
+    "pyyaml>=6.0",
+    "pillow>=10.0",
+]
+
+[project.scripts]
+simsplat-pipeline = "simsplat.pipeline:main"
+
+[tool.setuptools.packages.find]
+include = ["simsplat*"]

@@ -1,0 +1,25 @@
+__pycache__/
+*.py[cod]
+*$py.class
+*.egg-info/
+.eggs/
+build/
+dist/
+.venv/
+.pytest_cache/
+*.log
+*.tmp
+
+# Heavy binary 3D assets, checkpoints, and simulation caches (keep lightweight results/*.json & docs/assets/*.png)
+outputs/
+*.ply
+*.usdc
+*.usd
+*.pt
+*.pth
+*.npz
+*.npy
+*.mp4
+wandb/
+tfevents*
+.DS_Store

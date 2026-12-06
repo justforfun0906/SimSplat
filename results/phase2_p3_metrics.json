@@ -1,0 +1,182 @@
+{
+  "5f99900f09/simsplat_da3": {
+    "scene": "5f99900f09",
+    "variant": "simsplat_da3",
+    "p3": [
+      39,
+      1,
+      0,
+      0
+    ],
+    "p3_success": 39,
+    "p3_fall": 1,
+    "p3_timeout": 0,
+    "p3_invalid": 0,
+    "total_pairs": 40
+  },
+  "5f99900f09/simsplat_pda": {
+    "scene": "5f99900f09",
+    "variant": "simsplat_pda",
+    "p3": [
+      39,
+      0,
+      0,
+      1
+    ],
+    "p3_success": 39,
+    "p3_fall": 0,
+    "p3_timeout": 0,
+    "p3_invalid": 1,
+    "total_pairs": 40
+  },
+  "578511c8a9/simsplat_da3": {
+    "scene": "578511c8a9",
+    "variant": "simsplat_da3",
+    "p3": [
+      20,
+      7,
+      1,
+      12
+    ],
+    "p3_success": 20,
+    "p3_fall": 7,
+    "p3_timeout": 1,
+    "p3_invalid": 12,
+    "total_pairs": 40
+  },
+  "578511c8a9/simsplat_pda": {
+    "scene": "578511c8a9",
+    "variant": "simsplat_pda",
+    "p3": [
+      21,
+      2,
+      2,
+      15
+    ],
+    "p3_success": 21,
+    "p3_fall": 2,
+    "p3_timeout": 2,
+    "p3_invalid": 15,
+    "total_pairs": 40
+  },
+  "5942004064/simsplat_da3": {
+    "scene": "5942004064",
+    "variant": "simsplat_da3",
+    "p3": [
+      39,
+      0,
+      0,
+      1
+    ],
+    "p3_success": 39,
+    "p3_fall": 0,
+    "p3_timeout": 0,
+    "p3_invalid": 1,
+    "total_pairs": 40
+  },
+  "5942004064/simsplat_pda": {
+    "scene": "5942004064",
+    "variant": "simsplat_pda",
+    "p3": [
+      39,
+      0,
+      0,
+      1
+    ],
+    "p3_success": 39,
+    "p3_fall": 0,
+    "p3_timeout": 0,
+    "p3_invalid": 1,
+    "total_pairs": 40
+  },
+  "7831862f02/simsplat_da3": {
+    "scene": "7831862f02",
+    "variant": "simsplat_da3",
+    "p3": [
+      37,
+      0,
+      0,
+      3
+    ],
+    "p3_success": 37,
+    "p3_fall": 0,
+    "p3_timeout": 0,
+    "p3_invalid": 3,
+    "total_pairs": 40
+  },
+  "7831862f02/simsplat_pda": {
+    "scene": "7831862f02",
+    "variant": "simsplat_pda",
+    "p3": [
+      37,
+      0,
+      0,
+      3
+    ],
+    "p3_success": 37,
+    "p3_fall": 0,
+    "p3_timeout": 0,
+    "p3_invalid": 3,
+    "total_pairs": 40
+  },
+  "9071e139d9/simsplat_da3": {
+    "scene": "9071e139d9",
+    "variant": "simsplat_da3",
+    "p3": [
+      40,
+      0,
+      0,
+      0
+    ],
+    "p3_success": 40,
+    "p3_fall": 0,
+    "p3_timeout": 0,
+    "p3_invalid": 0,
+    "total_pairs": 40
+  },
+  "9071e139d9/simsplat_pda": {
+    "scene": "9071e139d9",
+    "variant": "simsplat_pda",
+    "p3": [
+      40,
+      0,
+      0,
+      0
+    ],
+    "p3_success": 40,
+    "p3_fall": 0,
+    "p3_timeout": 0,
+    "p3_invalid": 0,
+    "total_pairs": 40
+  },
+  "a8bf42d646/simsplat_da3": {
+    "scene": "a8bf42d646",
+    "variant": "simsplat_da3",
+    "p3": [
+      29,
+      2,
+      3,
+      6
+    ],
+    "p3_success": 29,
+    "p3_fall": 2,
+    "p3_timeout": 3,
+    "p3_invalid": 6,
+    "total_pairs": 40
+  },
+  "a8bf42d646/simsplat_pda": {
+    "scene": "a8bf42d646",
+    "variant": "simsplat_pda",
+    "p3": [
+      31,
+      3,
+      0,
+      6
+    ],
+    "p3_success": 31,
+    "p3_fall": 3,
+    "p3_timeout": 0,
+    "p3_invalid": 6,
+    "total_pairs": 40
+  }
+}

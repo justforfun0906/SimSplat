@@ -27,10 +27,8 @@ from torchmetrics.image import PeakSignalNoiseRatio, StructuralSimilarityIndexMe
 from torchmetrics.image.lpip import LearnedPerceptualImagePatchSimilarity
 
 from gsplat.rendering import rasterization, rasterization_2dgs
+from simsplat.paths import GT27_ROOT, GT_ROOT, ISAAC_NAV_DIR, OUT_ROOT, WORKSPACE_ROOT as ROOT
 from simsplat.mesh_anchored_3dgs import (
-    GT_WORKSPACE_ROOT as ROOT,
-    OUT_WORKSPACE_ROOT as ROOT,
-    WORKSPACE_ROOT as ROOT,
     load_pinhole_views,
     load_standard_3dgs_ply,
     precompute_mesh_targets,

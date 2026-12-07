@@ -2,11 +2,52 @@
 
 **Decoupled Volumetric Free-Space Carving SDF Collision + Mesh-Anchored 3D Gaussian Splatting for Real-to-Sim Humanoid Reinforcement Learning**
 
-[![License: MIT](https://img.shields.io/badge/License-MIT-blue.svg)](LICENSE)
-[![Python 3.10 / 3.12](https://img.shields.io/badge/Python-3.10%20%7C%203.12-green.svg)](pyproject.toml)
-[![Isaac Lab RL](https://img.shields.io/badge/NVIDIA-Isaac%20Lab%20E2E-76B900.svg)](docs/reports/step6_isaaclab_e2e_integration.md)
+[![Project Page](https://img.shields.io/badge/Project%20Page-SimSplat-0f766e?style=for-the-badge)](https://justforfun0906.github.io/SimSplat/)
+[![License: MIT](https://img.shields.io/badge/License-MIT-blue.svg?style=for-the-badge)](LICENSE)
+[![Python 3.10 / 3.12](https://img.shields.io/badge/Python-3.10%20%7C%203.12-green.svg?style=for-the-badge)](pyproject.toml)
+[![NVIDIA Isaac Lab E2E](https://img.shields.io/badge/NVIDIA-Isaac%20Lab%20E2E-76B900.svg?style=for-the-badge)](docs/reports/step6_isaaclab_e2e_integration.md)
 
-**SimSplat** builds simulation-ready indoor digital twins in **`~4.88 min/scene`** on a single RTX 5090 by decoupling **metric PhysX collision geometry** (2 cm GPU TSDF + inverse-variance free-space voxel carving) from **photorealistic, high-throughput visual rendering** (mesh-anchored standard 3DGS + canonical train-time exposure disentanglement), and streams live egocentric observations directly into **NVIDIA Isaac Lab** Unitree G1 29-DoF PPO training (`>550 FPS` live in-loop, `1,284 FPS` standalone batch-16) with zero third-party `plyfile` dependency inside the simulator environment.
+**Interactive Videos, Flythroughs & Full Comparison Charts:** **[https://justforfun0906.github.io/SimSplat/](https://justforfun0906.github.io/SimSplat/)**
+
+![SimSplat Overview Teaser](docs/assets/teaser_banner.jpg)
+
+**SimSplat** converts raw indoor RGB or RGB-D captures into **simulation-ready digital twins in `~4.88 min/scene`** on a single RTX 5090 by decoupling **metric PhysX collision geometry** (2 cm GPU TSDF + inverse-variance free-space voxel carving) from **photorealistic, high-throughput visual rendering** (mesh-anchored standard 3DGS + canonical train-time exposure disentanglement), and streams live egocentric observations directly into **NVIDIA Isaac Lab** Unitree G1 29-DoF PPO training (`559–579 FPS` live in-loop, `1,284 FPS` standalone batch-16) with zero third-party `plyfile` dependency inside the simulator runtime.
+
+---
+
+## Demo Gallery: Unitree G1 29-DoF Inside Reconstructed 3DGS Rooms
+
+Full MP4 playback of third-person humanoid navigation + synchronized live chest-camera 3DGS PiP + 3DGS↔Mesh wipe flythroughs are available on the **[Project Page](https://justforfun0906.github.io/SimSplat/)**.
+
+### Live Humanoid Navigation in Photorealistic 3DGS + 2 cm PhysX Collision
+
+| ScanNet++ `5f99900f09` (8.3 m Route, Monocular DA3) | ScanNet++ `9071e139d9` (6.7 m Route, 40/40 P3) | MuSHRoom `honka` (iPhone LiDAR, Zero Tuning) |
+| :---: | :---: | :---: |
+| ![Unitree G1 navigation in ScanNet++ 5f99900f09](docs/assets/demo_g1_5f99900f09.jpg) | ![Unitree G1 navigation in ScanNet++ 9071e139d9](docs/assets/demo_g1_9071e139d9.jpg) | ![Unitree G1 navigation in MuSHRoom honka](docs/assets/demo_g1_mushroom_honka.jpg) |
+
+### Live Isaac Lab Egocentric Chest-Camera Observations (During Active PPO Loops)
+
+| ScanNet++ `5f99900f09` (16-Env Visual PPO @ `559.31 FPS`) | MuSHRoom `mushroom_honka` (Cross-Dataset @ `579.09 FPS`) |
+| :---: | :---: |
+| ![Live Unitree G1 16-env ego RGB in ScanNet++ 5f99900f09](docs/assets/ego_rgb_5f99900f09.png) | ![Live Unitree G1 ego RGB in MuSHRoom honka](docs/assets/ego_rgb_mushroom_honka.png) |
+
+---
+
+## Visual Quality & Collision Failure Diagnosis Showcase
+
+### Side-by-Side Comparison vs. Prior Real2Sim Methods (`ScanNet++ 5f99900f09`)
+
+![Baseline visual and depth-alignment comparison](docs/assets/visual_comparison_baselines.jpg)
+
+### Root-Cause Proof: Joint Mesh Deformation Tears Holes vs. Decoupled `1/z²` Free-Space Carving (`3db0a1c8f3`)
+
+![Top-down collision mesh comparison OMeGa Clean-Init vs SimSplat-PDA](docs/assets/collision_carving_ablation.jpg)
+
+### ScanNet++ & Zero-Tuning MuSHRoom Reconstructions (`RGB | 3DGS | Depth Error | 2 cm Collision Normals`)
+
+![ScanNet++ visual and geometric alignment gallery](docs/assets/visual_gallery_scannetpp.jpg)
+
+![MuSHRoom zero-tuning smartphone visual and geometric gallery](docs/assets/visual_gallery_mushroom.jpg)
 
 ---
 
@@ -24,23 +65,21 @@ flowchart TD
     ISAAC --> RL["Zero-Dependency SimSplat3DGSRenderer (224×224) + Frozen DINOv3 ViT-S/16 + RSL-RL PPO (Unitree G1 29-DoF)"]
 ```
 
-Why decouple collision and rendering? Our controlled root-cause trials (`omega_cleaninit`, synthetic expected-depth test) demonstrated that:
+Why decouple collision and rendering? Controlled root-cause experiments (`omega_cleaninit`, synthetic expected-depth test) demonstrated:
 1. Optimizing unstructured mesh vertices via photometric gradients tears twice as many floor holes across low-texture rooms (`1.68 m² -> 3.46 m²`, collapsing navigation from `34/40` to `6/40`).
-2. Standard 3DGS expected depth exhibits up to `-5.13 cm` oblique foreshortening bias at `90° FOV` grazing floor angles even at `0.000 cm` geometric error, whereas routing PhysX contact/height queries to the aligned TSDF mesh and RGB observations to mesh-anchored 3DGS preserves both millimeter-accurate physics (`2.12 cm` median 3D surface alignment) and `>1,280 FPS` batch-16 visual throughput.
+2. Standard 3DGS expected depth exhibits up to `-5.13 cm` oblique foreshortening bias at `90° FOV` grazing floor angles even at `0.000 cm` geometric error, whereas routing PhysX contact/height queries to the aligned TSDF mesh and RGB observations to mesh-anchored 3DGS preserves both millimeter-accurate physics (`2.12 cm` median 3D surface alignment) and `1,284 FPS` batch-16 visual throughput.
 
 ---
 
-## Live Isaac Lab Egocentric Observations (Unitree G1 29-DoF)
+## Benchmark Comparison Charts & Verified Results
 
-Captured directly from the Unitree G1 chest-mounted camera (`+0.12 m` forward, `+0.22 m` up on `torso_link`) during live RL training/evaluation:
+![ScanNet++ 15-Scene Collision & Geometry Benchmark](docs/assets/chart_scannetpp_collision.png)
 
-| ScanNet++ `5f99900f09` (16-Env Visual PPO @ `559.31 FPS`) | MuSHRoom `mushroom_honka` (Cross-Dataset Smartphone Capture @ `579.09 FPS`) |
-| :---: | :---: |
-| ![Live Unitree G1 16-env ego RGB in ScanNet++ 5f99900f09](docs/assets/ego_rgb_5f99900f09.png) | ![Live Unitree G1 ego RGB in MuSHRoom honka](docs/assets/ego_rgb_mushroom_honka.png) |
+![Root-Cause Floor Tearing Proof and Speed-Collision-Visual Pareto Frontier](docs/assets/chart_root_cause_pareto.png)
 
----
+![Zero-Shot P3 Transfer and MuSHRoom Generalization](docs/assets/chart_p3_and_mushroom.png)
 
-## Verified Benchmark Highlights
+![Live Isaac Lab PPO Throughput and Synthetic Expected-Depth Bias Proof](docs/assets/chart_isaaclab_throughput.png)
 
 ### 1. ScanNet++ Full 15-Scene Paired Collision Benchmark (`0.27 m` Humanoid Clearance, 600 Episodes / Method)
 
@@ -79,7 +118,7 @@ SimSplat cleanly bridges two Python environments without forcing `plyfile` or `t
 
 1. **Reconstruction environment** (Python 3.10+, e.g. `.venv/omega-3.10`):
    ```bash
-   git clone <repo-url> simsplat && cd simsplat
+   git clone https://github.com/justforfun0906/SimSplat.git simsplat && cd simsplat
    pip install -e .
    ```
    Install `gsplat` with CUDA support (`CUDA_HOME` & `TORCH_CUDA_ARCH_LIST`, e.g. `12.0` for RTX 5090 / Blackwell).
@@ -133,8 +172,6 @@ Useful pipeline flags:
 
 ### Direct Isaac Lab RL Training & Resume Evaluation (`scripts/train_isaaclab_simsplat.py`)
 
-Train or evaluate directly from a generated `simsplat_manifest.json`:
-
 ```bash
 $SIMSPLAT_ISAAC_PYTHON scripts/train_isaaclab_simsplat.py \
   --manifest "$SIMSPLAT_OUTPUT_ROOT/5f99900f09/simsplat_da3/simsplat_manifest.json" \
@@ -161,9 +198,12 @@ $SIMSPLAT_ISAAC_PYTHON scripts/train_isaaclab_simsplat.py \
 
 To benchmark physics-only throughput (`height_scan` or `geometry_only`), swap `--obs_mode height_scan`.
 
-### Running Unit Tests
+### Regenerate Figures & Run Unit Tests
 
 ```bash
+# Regenerate all publication charts and demo galleries from results/*.json
+python scripts/generate_figures.py
+
 # Reconstruction environment tests (PLY parser parity vs plyfile, disparity Laplacian, transforms)
 python -m unittest -v tests.test_ply_io_and_camera
 
@@ -181,13 +221,14 @@ simsplat/
 │   └── default_simsplat.yaml          # Default A1/A2/A3/RL hyperparameters
 ├── docs/
 │   ├── academic_paper.md              # Formal technical paper report
-│   ├── method_guide_zh.md             # Comprehensive Traditional Chinese guide
-│   ├── assets/                        # Live Unitree G1 egocentric render previews
+│   ├── method_guide_zh.md             # Comprehensive method guide (Traditional Chinese)
+│   ├── assets/                        # Teaser banner, Unitree G1 demos, galleries & charts
 │   └── reports/                       # Step 0–6 experimental & E2E verification logs
 ├── results/                           # Compact benchmark JSONs (ScanNet++, MuSHRoom, P3, E2E)
 ├── scripts/
 │   ├── eval_collision_pilot.py        # P2 collision & geometry benchmark runner
 │   ├── eval_depth_alignment.py        # Stage A1 depth error/alignment diagnostics
+│   ├── generate_figures.py            # Reproducible English chart & visual gallery generator
 │   ├── run_mushroom_generalization.py # MuSHRoom honka/classroom evaluation runner
 │   ├── run_omega_cleaninit.sh         # Clean-init joint deformation control runner
 │   ├── run_p3_batch.py                # Frozen height-scan P3 zero-shot RL evaluator
@@ -215,10 +256,11 @@ simsplat/
 
 ---
 
-## Documentation
+## Documentation & Project Page
 
-- **Detailed Method Guide (Traditional Chinese, non-abbreviated):** [docs/method_guide_zh.md](docs/method_guide_zh.md)
+- **Interactive Project Page (Videos, Flythroughs & Charts):** [https://justforfun0906.github.io/SimSplat/](https://justforfun0906.github.io/SimSplat/)
 - **Academic Paper Technical Report:** [docs/academic_paper.md](docs/academic_paper.md)
+- **Comprehensive Method Guide (Traditional Chinese):** [docs/method_guide_zh.md](docs/method_guide_zh.md)
 - **Isaac Lab E2E Integration Report:** [docs/reports/step6_isaaclab_e2e_integration.md](docs/reports/step6_isaaclab_e2e_integration.md)
 - **Development Logs (Steps 0–5):** [docs/reports/](docs/reports)
 
@@ -233,7 +275,8 @@ If you find **SimSplat** helpful for Real-to-Sim indoor reconstruction or humano
   title  = {SimSplat: Decoupled Volumetric Free-Space Carving and Mesh-Anchored 3D Gaussian Splatting for Real-to-Sim Humanoid Reinforcement Learning},
   author = {SimSplat Contributors},
   year   = {2026},
-  note   = {Technical Report and Open-Source Benchmark Suite}
+  url    = {https://github.com/justforfun0906/SimSplat},
+  note   = {Project Page: https://justforfun0906.github.io/SimSplat/}
 }
 ```
 
